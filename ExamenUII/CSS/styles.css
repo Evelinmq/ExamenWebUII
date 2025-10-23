@@ -1,0 +1,23 @@
+.titulo{
+    font-style: italic;
+    background-color: rgb(97, 250, 250);
+    text-align: center;
+}
+
+.agregar{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: normal;
+    background-color: rgb(199, 163, 233);
+}
+
+.tareas{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: normal;
+    text-align: center;
+}
+
+.li{
+    text-decoration: line-through;
+    background-color: rgb(181, 187, 192);
+    font-style: italic;
+}
